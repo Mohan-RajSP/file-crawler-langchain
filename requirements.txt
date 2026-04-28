@@ -1,0 +1,12 @@
+# LangChain ecosystem (all external lib access goes through LangChain)
+langchain-chroma>=0.2.0
+langchain-huggingface>=0.1.0
+langchain-text-splitters>=0.2.0
+
+# Optional embedding providers (install only what you need)
+langchain-ollama>=0.3.0      # Uncomment for Ollama support
+# langchain-openai>=0.3.0      # Uncomment for OpenAI support
+
+# Infrastructure
+psutil>=5.9.0
+python-dotenv>=1.0.0
